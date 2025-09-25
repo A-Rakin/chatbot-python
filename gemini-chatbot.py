@@ -7,7 +7,7 @@ load_dotenv()
 
 # Replace the line below with your actual, full API key
 # Note: This is an example, and the prefix 'AIzaSy' is typically correct.
-GEMINI_API_KEY_DIRECT = 'AIzaSyAwo67VtY9NoGwkLuFomaEoQTG1h6XiQHo' 
+GEMINI_API_KEY_DIRECT = 'YOUR-API_KEY_HERE' 
 
 # Change this line to use your hardcoded variable instead of os.getenv()
 # genai.configure(api_key=os.getenv("GEMINI_API_KEY")) 
